@@ -1,0 +1,3 @@
+@echo off
+echo Starting Login Anomaly Detection Dashboard...
+streamlit run dashboard.py
